@@ -1,6 +1,6 @@
 # HLogCsvTyp
 アマチュア無線用簡単交信ログ管理ソフト(POTA JCC SOTA JAFF対応）
-# HLogCsvTyp
+
 ### アマチュア無線用・簡単交信ログ管理ソフト
 
 Copyright (C) 2026 JR1DOT. All Rights Reserved.
@@ -19,6 +19,9 @@ HLogCsvTypは現状のまま提供しており、動作の完全性や無不具�
 ご利用にあたっては、交信記録CSVファイルの定期的なバックアップをお願いいたします。
 
 本ソフトウェアは、ご利用者自身の判断と責任においてお使いください。
+
+## ダウンロード先
+ https://github.com/sjt118/HLogCsvTyp/releases
 
 ## 開発の動機
 
